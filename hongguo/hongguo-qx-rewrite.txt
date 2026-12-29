@@ -1,0 +1,6 @@
+# 红果短剧去广告 · QX 重写（2026-12-29）
+^https?:\/\/ads\d+-normal(-lf)?\.zijieapi\.com\/ url reject-dict
+^https?:\/\/api-access\.pangolin-sdk-toutiao\d*\.com\/ url reject-dict
+^https?:\/\/gromore\.pangolin-sdk-toutiao\.com\/ url reject-dict
+^https?:\/\/lf\d+-ad-union-sdk\.pglstatp-toutiao\.com\/ url reject-dict
+hostname = ads*-normal*.zijieapi.com, api-access.pangolin-sdk-toutiao*.com, gromore.pangolin-sdk-toutiao.com, lf*-ad-union-sdk.pglstatp-toutiao.com

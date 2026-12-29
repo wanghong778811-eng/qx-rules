@@ -1,0 +1,28 @@
+#       [rewrite_local] 里的规则加到重写段；[mitm] 的 hostname 并入你现有的 hostname 行。
+[filter_local]
+host-keyword, pangolin, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, pglstatp-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao1.com, reject
+host-suffix, pangle.io, reject
+host, ad.toutiao.com, reject
+host, zlink.ugsdk.cn, reject
+host-keyword, reading-ad, reject
+host-keyword, qznovelvod-ad, reject
+host-keyword, -ad.qznovelvod.com, reject
+host-keyword, -ad-sign.byteimg.com, reject
+host-keyword, ads0-normal, reject
+host-keyword, ads1-normal, reject
+host-keyword, ads2-normal, reject
+host-keyword, ads3-normal, reject
+host-keyword, ads4-normal, reject
+host-keyword, ads5-normal, reject
+host-keyword, ads6-normal, reject
+host-keyword, ads7-normal, reject
+host-keyword, ads8-normal, reject
+host-keyword, ads9-normal, reject
+host, mon.toutiaocloud.net, reject
+host, mon.toutiaocloud.com, reject
+host-keyword, applog.fqnovel.com, reject
+host-keyword, -misc.fqnovel.com, reject
+
