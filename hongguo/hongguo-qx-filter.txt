@@ -1,5 +1,4 @@
-#       [rewrite_local] 里的规则加到重写段；[mitm] 的 hostname 并入你现有的 hostname 行。
-[filter_local]
+# 红果短剧去广告 · QX 分流（2026-12-29）
 host-keyword, pangolin, reject
 host-suffix, pglstatp-toutiao.com, reject
 host-suffix, pglstatp-toutiao-b.com, reject
@@ -25,4 +24,3 @@ host, mon.toutiaocloud.net, reject
 host, mon.toutiaocloud.com, reject
 host-keyword, applog.fqnovel.com, reject
 host-keyword, -misc.fqnovel.com, reject
-
